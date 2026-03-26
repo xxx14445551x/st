@@ -1,2 +1,2 @@
-local kat = "undetected"
-local knife_ability = "undetected"
+kat = "undetected"
+knife_ability = "undetected"
